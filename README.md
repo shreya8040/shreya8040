@@ -19,7 +19,6 @@ While I like building small apps, I’m also looking to collaborate on open sour
 
 Apart from art and tech, I love to read comics, play sports like badminton,basketball and cricket and... yeah pretty much anything alse I do is related to art or tech - sketch/paint/illustrate, craft stuff with different materials, tinker around on gadget settings, try to confuse and therefore test different LLMs, test different apps and websites -I'm into consumer tech- or go down a rabbit hole trying to learn something by researching about a vast topic like...networks or cybersecurity.
 
-My tech enthusiast self: [Youtube](https://www.youtube.com/@techstuffbasically/featured)
 
 
 
