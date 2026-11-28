@@ -4,7 +4,7 @@
 I'm on a forever quest of discovering and learning more about my twin passions: art and tech - both on their own plus all the interdisciplinary fields. 
         I wrote a review paper about this symbiosis: https://zenodo.org/records/17606681
 
-My skills and projects:   [CV - latest](https://drive.google.com/file/d/1PEXZABNJD3Iqffxf1YJSu_JLFbApkvdD/view?usp=sharing)
+My skills and projects:   [CV](https://drive.google.com/file/d/1ZPiIftAd2ng9S89OFwlqXfZR5TLX3aX9/view?usp=sharing)
 
 
 | `Technically` I speak | `Creatively` I speak |
@@ -23,7 +23,7 @@ Apart from art and tech, I love to read comics, play sports like badminton,baske
 
 
 
-Open to collaborate : hello@withshreya.tech  
+Open to collaborate : mail@sbuilds.studio 
 
 
 
